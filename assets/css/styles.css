@@ -1,0 +1,76 @@
+:root{
+  --bg-dark: #2a1b0f;
+  --brand: #ff9900;
+  --brand-2: #ff3cae;
+  --text: #000000b6;
+  --text-light: #fffcf5;
+}
+html { scroll-behavior: smooth; }
+body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, "Helvetica Neue", Arial; color: var(--text); }
+section[id] { scroll-margin-top: 90px; }  /* offset anclas por navbar fija */
+
+/* Barra */
+.navbarScroll{ transition: background-color .25s ease, box-shadow .25s ease; background: transparent; }
+.navbarScroll.scrolled{ background: rgba(34, 18, 11, 0.85); box-shadow: 0 6px 24px rgba(0,0,0,.16); backdrop-filter: blur(6px); }
+.navbar .nav-link{ color: #f8fafc; opacity:.9; }
+.navbar .nav-link.active, .navbar .nav-link:hover{ opacity:1; text-decoration: underline; text-underline-offset: 6px; }
+
+/* Hero */
+.bgimage{
+  height: 100vh;
+  background: url("../images/heroimage.jpg") center/cover no-repeat fixed;
+  position: relative; color: var(--text-light);
+}
+.bgimage::after{ content:""; position:absolute; inset:0;
+  background: radial-gradient(80% 60% at 50% 40%, rgba(0,0,0,.15), rgba(0,0,0,.65));
+}
+.hero-text{ position: relative; z-index: 1; }
+.hero_title{ font-size: clamp(2rem, 5vw, 4rem); font-weight: 800; }
+.hero_desc{ font-size: clamp(1rem, 2.5vw, 1.4rem); opacity:.95; }
+.text-gradient{ background: linear-gradient(90deg, var(--brand), var(--brand-2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+/* Secciones */
+.section-padding{ padding: 80px 0; }
+.section-title{ font-weight: 800; }
+
+/* SObre mí*/
+.imageAboutPage{ width: 100%; border-radius: 16px; }
+
+/* Tarjetas */
+.card-soft{ border: 1px solid rgba(0,0,0,.06); transition: transform .2s ease, box-shadow .2s ease; overflow: hidden; }
+.card-soft:hover{ transform: translateY(-4px); box-shadow: 0 10px 30px rgba(0,0,0,.12); }
+
+/* Skills */
+.skill-logo{ width:56px; height:56px; object-fit: contain; }
+
+/* Proyectos */
+.card-project .card-img-top{ aspect-ratio: 16/9; object-fit: cover; }
+
+/*  Footer */
+footer{ background: #f8fafc; }
+
+/*Botones*/
+.btn-primary {
+  background-color: var(--brand);
+  border-color: var(--brand);
+  color: #000;
+}
+.btn-primary:hover {
+  background-color: var(--brand-2);
+  border-color: var(--brand-2);
+  color: #fff;
+}
+
+/*Ariana color amarillo*/
+.navbar-brand {
+  color: var(--text-light) !important;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.navbar-brand:hover {
+  color: var(--brand-2) !important;
+  text-decoration: none;
+}
+
+
